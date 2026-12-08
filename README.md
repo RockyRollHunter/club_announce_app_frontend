@@ -29,6 +29,11 @@ lib/
 ├── services/      # API client and backend communication
 ├── widgets/       # Reusable UI components
 └── main.dart      # App entry point
+```
+## AI Usage Notes
 
+- **AI Assistance:** Used AI tools during development to brainstorm UI copy, troubleshoot environment/build errors, and speed up boilerplate and documentation drafting, with all code and seeded data reviewed and integrated manually.
+
+```text
 To test the app on a website, here is the link: https://rockyrollhunter.github.io/club_announce_app_frontend/
 Note: Hosted on Render’s free tier—please allow ~45 seconds for the backend server to wake up on first load, or watch the 1-minute demo video above.
